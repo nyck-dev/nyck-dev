@@ -27,8 +27,8 @@ Desafio 100 dias de código com o curso Desenvolvimento Web na Udemy | Acompanhe
 
 
 ### 🔗 Conecte-se comigo
-<a href="https://www.linkedin.com/in/nycolegs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="linkedin Nycole Gs" height="25" /></a> 
-<a href="https://www.instagram.com/nyck.dev/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nyck.dev" height="25" /></a>&nbsp;
+<a href="[https://www.linkedin.com/in/nycolegs/](https://www.linkedin.com/in/nycolegs/)" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="linkedin Nycole Gs" height="25" /></a> 
+<a href="[https://www.instagram.com/nyck.dev/](https://www.instagram.com/nks_dev/)" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nyck.dev" height="25" /></a>&nbsp;
 
 
 <!--
