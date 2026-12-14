@@ -1,37 +1,126 @@
-# Olá 👋 Meu nome é Nycole
-
-- 🔭 Atualmente estou trabalhando nas minhas skills para criar e contribuir em projetos de sucesso 😉
-- 🌱 Estou construindo meu portfólio. 👩‍💻
-- ⚡ Curiosidades: Eu ❤️ 🐶&😺&🎨&🎧
+<p align="center">
+    <img width="100%" src="./assets/img/hand-banner.jpg" alt="Welcome. I'm Nycole. Software Engineer">
+</p>
 
 
-### ✨ Sobre mim
-Sou entusiasta de tecnologia e de tudo que pareça com tecnologia. 😁
-Meu primeiro contato com programação aconteceu em 2022, mas me apaixonei pela área rapidamente e hoje busco constantemente por mais conhecimento.
+<h3 style="font-size: 30px; font-weight: bold;" align="center">About Me</h3>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+```typescript
+const nyck = {
+    realName: "Nycole",
+    role: "Software Developer",
+    location: "Brazil 🇧🇷",
+
+    building: [
+        "Web Applications",
+        "IT Management & Support Systems",
+        "Digital Products"
+    ],
+
+    learning: [
+        "React & Frontend Development",
+        "Node.js and Java & Backend Development",
+        "Database Management",
+        "Software Architecture",
+        "System Design"
+        "AI"
+    ],
+
+    hobies: {
+        books: ["not possible to list them all here"],
+        art: ["digital", "traditional"],
+        cats: ["Gigi", "Canela"],
+        music: ["Lo-fi"],
+        coffee: ["all morning", "all afternoon", "all night"]
+    }
+};
+```
+
+<br>
+
+</td>
+<td align="center">
+
+<img height="600px" src="./assets/img/confused-cat2.jpg"/>
+
+</td>
+</tr>
+</table>
 
 
-### 😎 Habilidades
-<a href="https://developer.mozilla.org/pt-BR/docs/Learn/HTML" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" height="30" /></a>
-<a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" height="30" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" height="23" /></a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" height="23" /></a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="figma" height="23" /></a> 
-<a href="https://code.visualstudio.com/docs" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" height="23" /></a> 
+<h3 style="font-size: 30px; font-weight: bold;" align="center">Contact Me</h3>
+<p align="center">
+  <a href="mailto:gnycole947@gmail.com"><img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/nycolegs/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/nks_dev/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
+<br>
 
-### 📕 Onde tenho dedicado meu tempo
-<!-- 
-Desafio 100 dias de código com o curso Desenvolvimento Web na Udemy | Acompanhe -> [#100daysofcode](https://github.com/nyck-dev/100-days-of-code-2024)
--->
-- Criando meu portfólio que será disponibilizado em breve. 
+<h3 style="font-size: 30px; font-weight: bold;" align="center">Tech <span style="font-size: 20px">&</span> Stacks</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS" />
+  <img src="https://img.shields.io/badge/Insomnia-%23000.svg?style=for-the-badge&logo=insomnia&logoColor=5849BE" alt="Insomnia" />
+  <img src="https://img.shields.io/badge/dbeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase" />
+  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white" alt="NPM" />
+  <img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Krita-%23203759.svg?style=for-the-badge&logo=krita&logoColor=EEF37B" alt="Krita" />
+  <img src="https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
+  <img src="https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Windows Terminal" />
+ <img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
+</p>
 
+<!-- <h3 style="font-size: 30px; font-weight: bold;" align="center">My certificates</h3>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href=""><img src="" alt="" width="100%"></a>
+      <h4>Title</h4>
+      <sub>description</sub>
+      <br><br>
+      <sub>
+      <a href="">try it</a> · <a href="">code</a>
+      </sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href=""><img src="" alt="" width="100%"></a>
+      <h4>Title</h4>
+      <sub>description</sub>
+      <br><br>
+      <sub>
+      <a href="">try it</a> · <a href="">code</a>
+      </sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href=""><img src="" alt="" width="100%"></a>
+      <h4>Title</h4>
+      <sub>description</sub>
+      <br><br>
+      <sub>
+      <a href="">try it</a> · <a href="">code</a>
+      </sub>
+    </td>
+  </tr>
+</table> -->
 
-### 🔗 Conecte-se comigo
-<a href="https://www.linkedin.com/in/nycolegs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="linkedin Nycole Gs" height="25" /></a> 
-<a href="https://www.instagram.com/nks_dev/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nyck.dev" height="25" /></a>&nbsp;
+<br><br>
+<hr>
 
+<p style="font-size: 30px; font-weight: bold;" align="center">
+  Thank you for your visit !
+</p>
 
-<!--
-## Estatísticas do GitHub 🫡
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nyck-dev&theme=transparent&_color=000&border_color=009929&show_icons=true&icon_color=009929&title_color=009929&text_color=FFF)
--->
