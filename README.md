@@ -3,7 +3,7 @@
 </p>
 
 
-<h3 style="font-size: 30px; font-weight: bold;" align="center">About Me</h3>
+<h2 align="center">About Me</h2>
 
 <table>
 <tr>
@@ -52,7 +52,7 @@ const nyck = {
 </table>
 
 
-<h3 style="font-size: 30px; font-weight: bold;" align="center">Contact Me</h3>
+<h2 align="center">Contact me</h2>
 <p align="center">
   <a href="mailto:gnycole947@gmail.com"><img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/nycolegs/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -61,7 +61,7 @@ const nyck = {
 
 <br>
 
-<h3 style="font-size: 30px; font-weight: bold;" align="center">Tech <span style="font-size: 20px">&</span> Stacks</h3>
+<h2 align="center">Tech Stacks</h2>
 <p align="center">
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -84,43 +84,42 @@ const nyck = {
  <img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
 </p>
 
-<!-- <h3 style="font-size: 30px; font-weight: bold;" align="center">My certificates</h3>
+<br>
+
+<h2 align="center">What I am building</h2>
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href=""><img src="" alt="" width="100%"></a>
-      <h4>Title</h4>
-      <sub>description</sub>
+      <a href="#"><img src="./assets/img/black-available-soon.png" alt="Available soon" width="100%"></a>
+      <h4>Available soon</h4>
+      <sub>A complete system for IT ticket management.</sub>
       <br><br>
       <sub>
-      <a href="">try it</a> · <a href="">code</a>
+      <!-- <a href="">try it</a> · <a href="">code</a> -->
       </sub>
     </td>
     <td width="33%" valign="top">
-      <a href=""><img src="" alt="" width="100%"></a>
-      <h4>Title</h4>
-      <sub>description</sub>
+      <a href="#"><img src="./assets/img/white-available-soon.png" alt="Available soon" width="100%"></a>
+      <h4>Available soon</h4>
+      <sub>Automated spreadsheet formatter.</sub>
       <br><br>
       <sub>
-      <a href="">try it</a> · <a href="">code</a>
+      <!-- <a href="">try it</a> · <a href="">code</a> -->
       </sub>
     </td>
     <td width="33%" valign="top">
-      <a href=""><img src="" alt="" width="100%"></a>
-      <h4>Title</h4>
-      <sub>description</sub>
+      <a href="#"><img src="./assets/img/black-available-soon.png" alt="Available soon" width="100%"></a>
+      <h4>Available soon</h4>
+      <sub>Study assistant. The best of all tools, all in one.</sub>
       <br><br>
       <sub>
-      <a href="">try it</a> · <a href="">code</a>
+      <!-- <a href="">try it</a> · <a href="">code</a> -->
       </sub>
     </td>
   </tr>
-</table> -->
+</table>
 
 <br><br>
 <hr>
 
-<p style="font-size: 30px; font-weight: bold;" align="center">
-  Thank you for your visit !
-</p>
-
+<h3 align="center">Thank you for your visit !</h3>
