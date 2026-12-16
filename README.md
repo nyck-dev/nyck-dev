@@ -6,13 +6,13 @@
 <table>
   <tr>
     <p align="center">
-      <a href="mailto:gnycole947@gmail.com" target="_blank"><img
+      <a href="mailto:gnycole947@gmail.com"><img
           src="https://img.shields.io/badge/Gmail-%23121011.svg?style=for-the-badge&logo=gmail&logoColor=white"
           alt="Gmail" /></a>
-      <a href="https://www.linkedin.com/in/nycolegs/" target="_blank"><img
+      <a href="https://www.linkedin.com/in/nycolegs/"><img
           src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white"
           alt="LinkedIn" /></a>
-      <a href="https://www.instagram.com/nks_dev/" target="_blank"><img
+      <a href="https://www.instagram.com/nks_dev/"><img
           src="https://img.shields.io/badge/Instagram-%23121011.svg?style=for-the-badge&logo=Instagram&logoColor=white"
           alt="Instagram" /></a>
     </p>
