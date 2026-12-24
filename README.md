@@ -24,7 +24,7 @@
     <td width="70%">
       <p>
 Hello World! <br>
-My name is Nycole, I'm a Brazilian Software Developer passionate about building web applications, software systems, and digital products.
+My name is Nycole, I'm a Brazilian Software Developer.
 
 I have knowledge of web development, JavaScript, Node.js, databases, and software systems management. I'm currently expanding my skills in React, backend development with Node.js and Java, Software Architecture, System Design, and Artificial Intelligence.
 
